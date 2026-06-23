@@ -35,6 +35,7 @@ Graduado en Desarrollo de Aplicaciones Web (DAW), proactivo y resolutivo. Me apa
 | Proyecto | Descripción | Tecnologías | Enlaces |
 | :--- | :--- | :--- | :--- |
 | **🎬 MoviMood (TFG)** | Aplicación de recomendación cinematográfica basada en el estado emocional. Cuenta con un algoritmo de scoring propio de 6 factores que consume la API de TMDB, red social interna (usuarios, colecciones), reseñas, videoteca personal y un *Mood Radar* dinámico para analizar patrones de consumo. | `React 19` `PHP` `MySQL` `TMDB API` `Resend` | [💻 Código](https://github.com/nicolebee23/Movimood) |
+| **🗓️ Plan Finde** | Aplicación web de gestión y generación de planes personalizados para fines de semana. Incluye un CRUD completo, sistema de autenticación basado en tokens, arquitectura de API REST limpia, paginación, descarga de planes a PDF y soporte offline básico (PWA). | `React 18` `PHP 8` `MySQL` `Vite` | [💻 Código](https://github.com/nicolebee23/Plan-Finde) |
 
 ---
 
