@@ -41,14 +41,16 @@ Graduado en Desarrollo de Aplicaciones Web (DAW), proactivo y resolutivo. Me apa
 
 ## 💼 Experiencia Práctica Reciente
 
-### Desarrollador Web (Prácticas FCT) - [Nombre de la Empresa]
-* Maquetación Frontend y diseño de interfaces de usuario responsivas utilizando tecnologías modernas.
-* Gestión de bases de datos relacionales, optimización de consultas y mantenimiento de la lógica de servidor.
+### 🚀 Desarrollador Web & Especialista SEO (Prácticas FCT) — Guadalweb
+*febrero 2025 - junio 2025*
 
----
+* **Diseño e Integración UI/UX:** Creación de prototipos interactivos en **Figma** y su posterior traslado a desarrollo web real, asegurando interfaces intuitivas, atractivas y *responsive*.
+* **Desarrollo a Medida:** Implementación y personalización de sitios web en **WordPress**, extendiendo funcionalidades mediante código y maquetación avanzada.
+* **WPO & SEO Técnico:** Optimización integral de la velocidad de carga (Core Web Vitals) y auditoría SEO *on-page* para maximizar el posicionamiento orgánico en motores de búsqueda.
+* **Innovación con IA:** Automatización de flujos de trabajo internos y optimización de tareas mediante la integración de modelos de lenguaje a través de la API de **Google AI Studio**.
 
 ## 📫 Contacto
 
 * **Workana:** [Enlace a tu perfil de Workana]
-* **Email:** tu-correo@outlook.es
-* **Ubicación:** [Tu Ciudad], España
+* **Email:** nicolebeeckmans@gmail.com
+* **Ubicación:** Madrid, España
